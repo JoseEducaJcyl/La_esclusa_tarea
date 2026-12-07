@@ -1,0 +1,9 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796664745
+dron.gd::GDScript::2790053432615524273::1796664282::0::1::::<>CharacterBody2D<><>0<>0<><>::
+esclusa.gd::GDScript::1692787045588963007::1796664745::0::1::::<>Node2D<><>0<>0<><>::
+esclusa.tscn::PackedScene::9184148860259086458::1796664745::0::1::::<><><>0<>0<><>::uid://yd87ql7uqoh0::::res://esclusa.gd<>uid://bdc6mx1npky7h::::res://jugador.gd<>uid://bf0r1i5skb57r::::res://dron.gd<>uid://bem43ofxfoblu::::res://assets/dron.png
+jugador.gd::GDScript::2603020875231032455::1796662139::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://assets/::1796664894
+dron.png::CompressedTexture2D::2693760130416684782::1796664502::1796664500::1::::<><><>0<>0<>65d37921bd8548577d89d791be5dc888<>res://.godot/imported/dron.png-7312655bd0a3984ccc172f099a205b0f.ctex::
+sillycat.jpg::CompressedTexture2D::7378434892096276826::1796664894::1796664895::1::::<><><>0<>0<>1b3b42826c386fd68916fd5413ae98fa<>res://.godot/imported/sillycat.jpg-4d3fd94fba609188f15059ab0d599b6e.ctex::
